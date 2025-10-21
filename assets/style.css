@@ -1,0 +1,16 @@
+/* Set global background and text colors */
+body {
+  background-color: white;
+  color: #212529;
+}
+
+/* Customize card shadows */
+.card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Center the H1 title */
+h1 {
+  text-align: center;
+  font-weight: 600;
+}

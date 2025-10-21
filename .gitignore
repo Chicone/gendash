@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Dash
+assets/*.map
+
+# Node/React (if you ever build JS components)
+node_modules/
+build/
+
+# Data / models
+data/
+models/
+*.csv
+*.h5
+*.pkl
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
